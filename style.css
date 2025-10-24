@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: hsl(221, 100%, 96%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    display: flex;
+    background-color: white;
+    border-radius: 5%;
+}
+
+.card1 {
+    background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+
+    padding: 17px;
+}
+
+.card1-titulo {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 18px;
+    color: hsl(241, 100%, 89%);
+    font-weight: 700;
+}
+
+.numeros {
+    font-family: "Hanken Grotesk", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+
+    background: linear-gradient(hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    color: hsl(241, 100%, 89%);
+}
+
+.numeros-text-n {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-weight: 800;
+    font-size: 50px;
+    color: white;
+}
+
+.card1-subtitulo{
+    text-align: center;
+    width: 220px;
+}
+
+.card1-subtitulo-text{
+    font-family: "Hanken Grotesk", sans-serif;
+    color: white;
+    font-weight: 700;
+}
+
+.card1-subtitulo-text-p{
+    font-family: "Hanken Grotesk", sans-serif;
+    color: hsl(241, 100%, 89%);
+    margin-top: 15px;
+}
+
+.card2{
+    padding: 18px;
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.card2-titulo {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 18px;
+    color: hsl(224, 30%, 27%);
+    font-weight: 700;
+}
+
+.card2-numeros{
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    border-radius: 10px;
+    gap: 0px   80px;
+}
+
+.card2-img{
+    display: flex;
+    flex-direction: row;    
+    gap:0px  10px;
+    align-items: center;
+}
+
+.number{
+    display: flex;
+    flex-direction: row;
+    gap: 0px 5px;
+}
+
+
+#red{
+    background-color: rgba(255, 87, 87, 0.062);
+}
+
+#yelow{
+    background-color: hsla(39, 100%, 56%, 0.062);
+}
+
+#green{
+    background-color: hsla(166, 100%, 37%, 0.062);
+}
+
+#blue{
+    background-color: hsla(234, 85%, 45%, 0.062);
+}
+
+
+
+#react{
+    font-family: "Hanken Grotesk", sans-serif;
+    color: hsl(0, 100%, 67%);
+}
+
+#memory{
+    font-family: "Hanken Grotesk", sans-serif;
+    color: hsl(39, 100%, 56%);
+}
+
+#verbal{
+    font-family: "Hanken Grotesk", sans-serif;
+    color: hsl(166, 100%, 37%);
+}
+
+#visual{
+    font-family: "Hanken Grotesk", sans-serif;
+    color: hsl(234, 85%, 45%);
+}
+
+.number{
+    font-family: "Hanken Grotesk", sans-serif;
+}
+
+span{
+    font-family: "Hanken Grotesk", sans-serif;
+    color: hsla(224, 30%, 27%, 0.527);   
+    font-weight: 800; 
+}
+
+button{
+    font-family: "Hanken Grotesk", sans-serif;
+    color: white;
+    padding:12px;
+    border-radius: 20px;
+    border: none;
+    background-color: hsl(224, 30%, 27%);
+}
+
+button:hover{
+    background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
+
+
+.botao{
+    margin-top: 10px;
+}
+
+@media (max-width:546px){
+    main{
+        flex-direction: column;
+        border-radius: 0px;
+         width: 100vw;
+    }
+
+    body{
+       
+        height: 100vh;
+    }
+
+    .card1{
+        gap: 5px;
+        border-radius: 0px 0px 20px 20px;
+        
+        
+        
+    }
+
+    .card1-subtitulo{
+        width: 280px;
+    }
+}
